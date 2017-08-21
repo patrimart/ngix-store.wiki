@@ -19,13 +19,6 @@ There are about three core concepts to understand to use this library:
 - IxActions
 
 
-## Documentation
-
-- [Using Lenses](lens.md)
-- [IxJS Composition](ixjs.md)
-- [IxActions](ixaction.md)
-
-
 ## On the shoulders of giants...
 
 - [@ngrx](https://github.com/ngrx)
