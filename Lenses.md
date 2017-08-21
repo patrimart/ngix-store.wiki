@@ -3,7 +3,7 @@
 
 Lenses are simply a way of viewing and modifying immutable data structures.
 
-Viewing the interior values of a data structure is very similar to using `@ngrx/store`'s `select` operator or `rxjs`'s `pluck` operator. The difference is that with a `lens`, you can also modify those values.
+Viewing the interior values of a data structure is very similar to using `@ngrx/store`'s `select` operator or `rxjs`'s `pluck` operator. The difference is that, with a `lens`, you can also modify those values.
 
 For example:
 
