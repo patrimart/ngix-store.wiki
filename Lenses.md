@@ -8,7 +8,7 @@ Viewing the interior values of a data structure is very similar to using `@ngrx/
 For example:
 
 ```ts
-import { lens, view, set, del } from "@ngix/store/lens";
+import { lens, view, set, del } from "@ngix/lens";
 
 const data = {
     foo: {
